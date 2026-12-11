@@ -4,7 +4,7 @@ Protótipo avulso de uma plataforma de ensino de inglês e português, com área
 
 ## Como abrir
 
-É um arquivo único, sem build e sem dependências. Abra `index.html` no navegador, ou publique a pasta em qualquer hospedagem estática (Cloudflare Pages, Netlify, GitHub Pages).
+É um arquivo único, sem build e sem dependências. Abra `docs/index.html` no navegador, ou publique a pasta em qualquer hospedagem estática (Cloudflare Pages, Netlify, GitHub Pages).
 
 As fontes (Bricolage Grotesque e Figtree) vêm do Google Fonts. Sem internet, o protótipo usa as fontes do sistema.
 
